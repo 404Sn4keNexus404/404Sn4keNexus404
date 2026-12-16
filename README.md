@@ -1,101 +1,37 @@
-# SNAKE NEXUS SECURITY
+![Snake Nexus Security](assets/snake-nexus.png)
 
-> Knowledge has no firewall.
+### Independent developer · Embedded systems & Linux
 
-### Independent Developer | Systems Engineering | Embedded C/C++
+I build firmware for ESP32 boards and custom Linux systems. My work ranges from getting a touchscreen running on real hardware to building a bootable Arch Linux image.
 
----
+![C / C++](assets/cpp.svg) ![Python](assets/python.svg) ![Bash](assets/bash.svg) ![Linux](assets/linux.svg) ![ESP32-S3](assets/esp.svg) ![FreeRTOS](assets/rtos.svg) ![PlatformIO](assets/pio.svg)
 
-## Open Source Contributions
+## Open source contributions
 
-**DisplayDrivers — 3 December 2026**
+| Contribution | Status |
+| :--- | :--- |
+| [Bruce #3218](https://github.com/BruceDevices/firmware/pull/3218) · Guition ESP32-S3 board support | ![Open](assets/open.svg) |
+| [DisplayDrivers #5](https://github.com/bmorcelli/DisplayDrivers/pull/5) · Guition display integration | ![Merged](assets/merged.svg) |
+| [DisplayDrivers #6](https://github.com/bmorcelli/DisplayDrivers/pull/6) · CO5300 support for older Arduino_GFX versions | ![Merged](assets/merged.svg) |
 
-- [PR #5 — Guition JC3248W535 Display Integration](https://github.com/bmorcelli/DisplayDrivers/pull/5) — MERGED
-- [PR #6 — CO5300 Arduino_GFX Compatibility](https://github.com/bmorcelli/DisplayDrivers/pull/6) — MERGED
+**On the bench** · I tested the Bruce port on a Guition JC3248W535C-I-Y. I put the display and SD card on separate SPI buses and fixed colour handling when rendering images.
 
-149 additions | 19 deletions | 5 modified source files
+## Selected projects
 
-FreeRTOS synchronization, framebuffer management, graphics rendering and backward compatibility.
-
----
-
-**Bruce Firmware · Open pull request**
-
-[PR #3218 — Guition JC3248W535 board support](https://github.com/BruceDevices/firmware/pull/3218)
-
-I ported Bruce to the Guition JC3248W535 ESP32-S3 board and tested it on a physical JC3248W535C-I-Y. The port covers the display, touchscreen, onboard SD card and image rendering.
-
----
-
-## Technical Focus
-
-- C/C++ & Embedded Systems
-- ESP32-S3 Firmware Development
-- FreeRTOS & Memory Management
-- Display Drivers & Hardware Abstraction
-- Linux Systems Engineering
-- Custom Kernels & ISO Build Systems
-- Digital Forensics
-- Authorized Security Research
-
----
-
-## Projects
-
-| Project | Status |
-|---|---|
-| DisplayDrivers Contributions | Merged upstream |
-| Bruce Guition Firmware Port | [PR #3218 open](https://github.com/BruceDevices/firmware/pull/3218) |
-| Snake Nexus Expansion Shield | Hardware design concept |
-| Snake Nexus ISO Builder | Tested locally |
-| Bug Bounty Auto Documenter | Published |
-| Evidence Integrity Manager | Published |
-| Snake Nexus Drive Wiper | Read-only prototype |
-| Snake Nexus OS | Development |
-| Lucy AI | Experimental prototype |
-
----
+- **Snake Nexus OS** · An Arch Linux live system in development. I’ve tested the ISO builder locally and am working on the desktop environment.
+- **Lucy AI** · A local voice assistant prototype that reads my schedule and the weather forecast aloud.
+- **Evidence Integrity Manager** · A published project for digital forensics.
 
 ## OPSWAT Academy
 
-| Certificate | Earned | CPE credits |
-|---|---|---:|
-| OPSWAT Cybersecurity Fundamentals Associate (OCFA) | 11 Dec 2026 | 1.25 |
-| Introduction to Critical Infrastructure Protection (ICIP) | 11 Dec 2026 | 0.50 |
-| My OPSWAT Portal Orientation Guide | 11 Dec 2026 | — |
+Completed 11 December 2026 · **1.75 CPE credits**
+
+![OCFA](assets/ocfa.svg) Cybersecurity Fundamentals Associate · 1.25 CPE
+
+![ICIP](assets/icip.svg) Introduction to Critical Infrastructure Protection · 0.50 CPE
+
+My OPSWAT Portal Orientation Guide · Course completed
 
 ---
 
-## Development Environment
-
-C++ · C · Bash · Python · FreeRTOS
-
-ESP32-S3 · PlatformIO · Git
-
-Arch Linux · Kali Linux
-
----
-
-## Current Research
-
-- FreeRTOS task diagnostics
-- Internal heap and PSRAM telemetry
-- Memory fragmentation analysis
-- Embedded graphics optimization
-- Hardware expansion architecture
-
----
-
-## Contact
-
-Email: snakenexusdev@hotmail.com
-
----
-
-### Development Philosophy
-
-Learn by building. Verify before claiming.
-
-> Reality is just a bug nobody has patched yet.
-
-**SNAKE NEXUS SECURITY // SYSTEMS ENGINEERING**
+[snakenexusdev@hotmail.com](mailto:snakenexusdev@hotmail.com) · *Learn by building. Verify before claiming.*
