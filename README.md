@@ -4,7 +4,7 @@
 
 I build firmware for ESP32 boards and custom Linux systems. My work ranges from getting a touchscreen running on real hardware to building a bootable Arch Linux image.
 
-![C / C++](assets/cpp.svg) ![Python](assets/python.svg) ![Bash](assets/bash.svg) ![Linux](assets/linux.svg) ![ESP32-S3](assets/esp.svg) ![FreeRTOS](assets/rtos.svg) ![PlatformIO](assets/pio.svg)
+![C / C++](assets/cpp.svg) ![Python](assets/python.svg) ![Bash](assets/bash.svg) ![Linux](assets/linux.svg) ![ESP32-S3](assets/esp.svg) ![FreeRTOS](assets/rtos.svg) ![PlatformIO](assets/pio.svg) [![Hack The Box](assets/htb.svg)](https://profile.hackthebox.com/profile/019f79ef-f42b-735e-b72d-7730f7ff0b57)
 
 ## Open source contributions
 
@@ -31,6 +31,12 @@ Completed 11 December 2026 · **1.75 CPE credits**
 ![ICIP](assets/icip.svg) Introduction to Critical Infrastructure Protection · 0.50 CPE
 
 My OPSWAT Portal Orientation Guide · Course completed
+
+## Cybersecurity training
+
+I use Hack The Box labs to practise digital forensics, incident response and reverse engineering, and to build my Linux and network security skills.
+
+[View my Hack The Box profile](https://profile.hackthebox.com/profile/019f79ef-f42b-735e-b72d-7730f7ff0b57)
 
 ---
 
